@@ -1,0 +1,61 @@
+{
+  "site": { "name": "Example Docs", "home_url": "https://example.com/docs/" },
+  "pages": [
+    {
+      "id": 1,
+      "type": "guide",
+      "status": "publish",
+      "slug": "set-up-a-webhook",
+      "title": "Set Up a Webhook",
+      "excerpt": "Create, test and secure a webhook.",
+      "body": "<h2>Create the Webhook</h2>\n<p>Open Settings and choose Webhooks. Then read <a href=\"https://example.com/docs/rotate-an-api-key/\">how to rotate an API key</a>.</p>",
+      "seo_title": "",
+      "seo_description": "Create a webhook, send a test event and check its signature.",
+      "fields": { "hero_subtitle": "In five steps" },
+      "created": "2026-03-10T08:30:00Z",
+      "modified": "2026-10-21T14:05:00Z"
+    },
+    {
+      "id": 2,
+      "type": "guide",
+      "status": "publish",
+      "slug": "rotate-an-api-key",
+      "title": "Rotate an API Key",
+      "excerpt": "Change a key without downtime.",
+      "body": "<h2>Why Rotate</h2>\n<p>A key that never changes is a key somebody else may have. On Windows, keep it out of <code>C:\\keys</code> &amp; other shared folders.</p>",
+      "seo_title": "Rotate an API Key Without Downtime",
+      "seo_description": "",
+      "fields": { "hero_subtitle": "" },
+      "created": "2026-04-02T09:00:00Z",
+      "modified": "2026-09-01T10:00:00Z"
+    },
+    {
+      "id": 3,
+      "type": "page",
+      "status": "publish",
+      "slug": "contact",
+      "title": "Contact",
+      "excerpt": "",
+      "body": "<p>Write to support@example.com. We answer within a day ☕.</p>",
+      "seo_title": "",
+      "seo_description": "",
+      "fields": {},
+      "created": "2026-01-15T12:00:00Z",
+      "modified": "2026-01-15T12:00:00Z"
+    },
+    {
+      "id": 4,
+      "type": "guide",
+      "status": "draft",
+      "slug": "limits",
+      "title": "Limits",
+      "excerpt": "",
+      "body": "<p>Not finished yet.</p>",
+      "seo_title": "",
+      "seo_description": "",
+      "fields": { "hero_subtitle": "" },
+      "created": null,
+      "modified": "2026-11-05T16:20:00Z"
+    }
+  ]
+}
